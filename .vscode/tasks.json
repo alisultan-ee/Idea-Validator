@@ -1,0 +1,79 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Idea Validator: Setup",
+      "type": "shell",
+      "command": "make setup",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Idea Validator: Open Codex CLI",
+      "type": "shell",
+      "command": "make codex",
+      "problemMatcher": []
+    },
+    {
+      "label": "Idea Validator: Doctor",
+      "type": "shell",
+      "command": "make doctor",
+      "problemMatcher": []
+    },
+    {
+      "label": "Idea Validator: New idea",
+      "type": "shell",
+      "command": "make new",
+      "problemMatcher": []
+    },
+    {
+      "label": "Idea Validator: Validate idea",
+      "type": "shell",
+      "command": "make validate NAME=${input:ideaSlug}",
+      "problemMatcher": []
+    },
+    {
+      "label": "Idea Validator: Real-world experiments",
+      "type": "shell",
+      "command": "make experiments NAME=${input:ideaSlug}",
+      "problemMatcher": []
+    },
+    {
+      "label": "Idea Validator: Open idea",
+      "type": "shell",
+      "command": "make open NAME=${input:ideaSlug}",
+      "problemMatcher": []
+    },
+    {
+      "label": "Idea Validator: List ideas",
+      "type": "shell",
+      "command": "make list",
+      "problemMatcher": []
+    },
+    {
+      "label": "Idea Validator: Compare ideas",
+      "type": "shell",
+      "command": "make compare",
+      "problemMatcher": []
+    },
+    {
+      "label": "Idea Validator: Discover opportunities",
+      "type": "shell",
+      "command": "make discover",
+      "problemMatcher": []
+    },
+    {
+      "label": "Idea Validator: Update frameworks",
+      "type": "shell",
+      "command": "make update",
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "ideaSlug",
+      "type": "promptString",
+      "description": "Idea folder name (slug), e.g. parkeerwijzer"
+    }
+  ]
+}

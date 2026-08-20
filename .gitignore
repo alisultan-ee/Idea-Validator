@@ -1,0 +1,15 @@
+# Downloaded third-party frameworks
+.tools/
+
+# Generated temporary task prompt
+.validator/current-prompt.md
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+
+# Optional local environment
+.env
+.env.*
+!.env.example

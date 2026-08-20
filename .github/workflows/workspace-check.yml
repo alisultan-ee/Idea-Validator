@@ -1,0 +1,21 @@
+name: Workspace check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Shell syntax
+        run: bash -n scripts/*.sh
+      - name: Makefile smoke test
+        run: make help
+      - name: Create and render test idea
+        run: |
+          make new NAME=ci-test TITLE="CI Test"
+          make validate NAME=ci-test
+          test -f ideas/ci-test/IDEA.md
+          test -f .validator/current-prompt.md

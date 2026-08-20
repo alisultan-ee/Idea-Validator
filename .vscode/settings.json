@@ -1,0 +1,10 @@
+{
+  "files.exclude": {
+    ".tools": true
+  },
+  "search.exclude": {
+    ".tools": true
+  },
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true
+}
